@@ -2,10 +2,11 @@
 
 ## Installation
 ### Quick installation
-Minimum requirements
+####Minimum requirements
 * Web server with PHP regatding to [Laravel requirements](http://laravel.com/docs/5.1/installation#installation)
 * [Composer](https://getcomposer.org/) installed
 
+####Installation process
 1. Clone the repo to some directory
 `git clone https://github.com/jdrda/olapus.git`
 2. Install vendor libraries
