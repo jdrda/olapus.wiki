@@ -12,6 +12,8 @@
 2. Install vendor libraries
 `composer install`
 3. Link your host to {olapus_installation}/public (due to Laravel limitation, the project cannot be run undere subdirectory, but must have own domains, working on workaround)
+4. Create file `/database/database.sqlite` and make it writable for your web server
+5. Run migrations `php artisan migrate`
 
 ## Configuration
 ### Quick configuration
