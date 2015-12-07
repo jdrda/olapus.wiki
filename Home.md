@@ -9,7 +9,7 @@
 3. Link your host to {olapus_installation}/public (due to Laravel limitation, the project cannot be run undere subdirectory, but must have own domains, working on workaround)
 
 ## Configuration
-### Quick coonfiguration
+### Quick configuration
 1. Copy `/.env.exmple` to `/.env`
 2. Copy `/app/Http/routesCustom-example.php` to `/app/httpd/routesCustom.php`
 The admin will be available under `//yourhost/admin`
