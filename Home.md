@@ -18,5 +18,5 @@
 ## Configuration
 ### Quick configuration
 1. Copy `/.env.exmple` to `/.env`
-2. Copy `/app/Http/routesCustom-example.php` to `/app/httpd/routesCustom.php`
+2. Copy `/app/Http/routesCustom-example.php` to `/app/Http/routesCustom.php`
 The admin will be available under `//yourhost/admin`
